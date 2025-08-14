@@ -1,0 +1,78 @@
+[
+  {
+    "_id": "5d7a514b5d2c12c7449be042",
+    "name": "Admin User",
+    "email": "admin@whyte.com",
+    "password": "123456",
+    "grade": "10th Grade",
+    "preferredLanguage": "english",
+    "role": "admin",
+    "subscription": {
+      "plan": "premium",
+      "startDate": "2023-01-01T00:00:00.000Z",
+      "endDate": "2024-01-01T00:00:00.000Z",
+      "status": "active",
+      "subjects": ["math", "science", "english", "social-studies", "computer-science"]
+    }
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be043",
+    "name": "Rahul Kumar",
+    "email": "rahul@gmail.com",
+    "password": "123456",
+    "grade": "9th Grade",
+    "preferredLanguage": "hindi",
+    "role": "user",
+    "subscription": {
+      "plan": "standard",
+      "startDate": "2023-03-15T00:00:00.000Z",
+      "endDate": "2023-09-15T00:00:00.000Z",
+      "status": "active",
+      "subjects": ["math", "science", "english"]
+    },
+    "progress": {
+      "math": 65,
+      "science": 78,
+      "english": 42
+    }
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be044",
+    "name": "Priya Singh",
+    "email": "priya@gmail.com",
+    "password": "123456",
+    "grade": "11th Grade",
+    "preferredLanguage": "english",
+    "role": "user",
+    "subscription": {
+      "plan": "basic",
+      "startDate": "2023-02-10T00:00:00.000Z",
+      "endDate": "2023-08-10T00:00:00.000Z",
+      "status": "active",
+      "subjects": ["math"]
+    },
+    "progress": {
+      "math": 82
+    }
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be045",
+    "name": "Amit Patel",
+    "email": "amit@gmail.com",
+    "password": "123456",
+    "grade": "8th Grade",
+    "preferredLanguage": "hindi",
+    "role": "user",
+    "subscription": {
+      "plan": "trial",
+      "startDate": "2023-05-01T00:00:00.000Z",
+      "endDate": "2023-05-15T00:00:00.000Z",
+      "status": "active",
+      "subjects": ["science", "social-studies"]
+    },
+    "progress": {
+      "science": 45,
+      "social-studies": 30
+    }
+  }
+]

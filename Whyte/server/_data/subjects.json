@@ -1,0 +1,200 @@
+[
+  {
+    "_id": "5d713995b721c3bb38c1f5d0",
+    "name": "Mathematics",
+    "slug": "math",
+    "description": "Learn mathematics concepts from basic arithmetic to advanced calculus with our interactive lessons and practice exercises.",
+    "grade": ["6th Grade", "7th Grade", "8th Grade", "9th Grade", "10th Grade", "11th Grade", "12th Grade"],
+    "icon": "math-icon.svg",
+    "color": "#3B82F6",
+    "chapters": [
+      {
+        "title": "Algebra Basics",
+        "description": "Introduction to algebraic expressions and equations",
+        "lessons": [
+          {
+            "title": "Variables and Expressions",
+            "content": "Learn about variables and how to write algebraic expressions.",
+            "resources": [
+              {
+                "type": "video",
+                "title": "Introduction to Variables",
+                "url": "/resources/videos/intro-to-variables.mp4"
+              },
+              {
+                "type": "quiz",
+                "title": "Variables Quiz",
+                "content": "Test your understanding of variables and expressions."
+              }
+            ]
+          },
+          {
+            "title": "Solving Linear Equations",
+            "content": "Learn how to solve linear equations step by step.",
+            "resources": [
+              {
+                "type": "exercise",
+                "title": "Linear Equations Practice",
+                "content": "Practice solving various linear equations."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Geometry",
+        "description": "Study of shapes, sizes, and properties of space",
+        "lessons": [
+          {
+            "title": "Introduction to Triangles",
+            "content": "Learn about different types of triangles and their properties.",
+            "resources": [
+              {
+                "type": "pdf",
+                "title": "Triangle Properties",
+                "url": "/resources/pdfs/triangle-properties.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tutors": [
+      {
+        "name": "Dr. Math",
+        "description": "Expert in mathematics with 10+ years of teaching experience",
+        "avatar": "dr-math-avatar.svg",
+        "specialization": "Algebra and Calculus"
+      },
+      {
+        "name": "Geometry Guru",
+        "description": "Specializes in making geometry concepts easy to understand",
+        "avatar": "geometry-guru-avatar.svg",
+        "specialization": "Geometry and Trigonometry"
+      }
+    ]
+  },
+  {
+    "_id": "5d713995b721c3bb38c1f5d1",
+    "name": "Science",
+    "slug": "science",
+    "description": "Explore the wonders of science through interactive lessons covering physics, chemistry, and biology.",
+    "grade": ["6th Grade", "7th Grade", "8th Grade", "9th Grade", "10th Grade", "11th Grade", "12th Grade"],
+    "icon": "science-icon.svg",
+    "color": "#10B981",
+    "chapters": [
+      {
+        "title": "Physics Fundamentals",
+        "description": "Basic principles of physics and mechanics",
+        "lessons": [
+          {
+            "title": "Newton's Laws of Motion",
+            "content": "Learn about the three fundamental laws that govern classical mechanics.",
+            "resources": [
+              {
+                "type": "video",
+                "title": "Newton's Laws Explained",
+                "url": "/resources/videos/newtons-laws.mp4"
+              },
+              {
+                "type": "quiz",
+                "title": "Physics Quiz",
+                "content": "Test your understanding of Newton's laws."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Chemistry Basics",
+        "description": "Introduction to atoms, elements, and chemical reactions",
+        "lessons": [
+          {
+            "title": "Atomic Structure",
+            "content": "Learn about the structure of atoms and the periodic table.",
+            "resources": [
+              {
+                "type": "pdf",
+                "title": "Periodic Table Guide",
+                "url": "/resources/pdfs/periodic-table.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tutors": [
+      {
+        "name": "Professor Physics",
+        "description": "PhD in Physics with a passion for teaching",
+        "avatar": "prof-physics-avatar.svg",
+        "specialization": "Classical and Quantum Physics"
+      },
+      {
+        "name": "Chemistry Coach",
+        "description": "Makes complex chemistry concepts simple and fun",
+        "avatar": "chem-coach-avatar.svg",
+        "specialization": "Organic and Inorganic Chemistry"
+      }
+    ]
+  },
+  {
+    "_id": "5d713995b721c3bb38c1f5d2",
+    "name": "English",
+    "slug": "english",
+    "description": "Improve your English language skills with comprehensive lessons on grammar, vocabulary, reading, and writing.",
+    "grade": ["6th Grade", "7th Grade", "8th Grade", "9th Grade", "10th Grade", "11th Grade", "12th Grade"],
+    "icon": "english-icon.svg",
+    "color": "#F59E0B",
+    "chapters": [
+      {
+        "title": "Grammar Essentials",
+        "description": "Master the fundamental rules of English grammar",
+        "lessons": [
+          {
+            "title": "Parts of Speech",
+            "content": "Learn about nouns, verbs, adjectives, and other parts of speech.",
+            "resources": [
+              {
+                "type": "exercise",
+                "title": "Parts of Speech Practice",
+                "content": "Identify different parts of speech in sentences."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Writing Skills",
+        "description": "Develop effective writing techniques for various purposes",
+        "lessons": [
+          {
+            "title": "Essay Structure",
+            "content": "Learn how to structure and write compelling essays.",
+            "resources": [
+              {
+                "type": "pdf",
+                "title": "Essay Writing Guide",
+                "url": "/resources/pdfs/essay-guide.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tutors": [
+      {
+        "name": "Grammar Guru",
+        "description": "Expert in English grammar and language structure",
+        "avatar": "grammar-guru-avatar.svg",
+        "specialization": "Grammar and Syntax"
+      },
+      {
+        "name": "Writing Wizard",
+        "description": "Published author who specializes in teaching writing skills",
+        "avatar": "writing-wizard-avatar.svg",
+        "specialization": "Creative and Academic Writing"
+      }
+    ]
+  }
+]
